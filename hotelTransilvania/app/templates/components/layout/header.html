@@ -1,44 +1,13 @@
 {% load static %}
-<header style="background-color: var(--color-background)" class="text-white">
+<header style="background-color: rgb(235, 239, 245)" class="text-black font-sans">
   <nav class="navbar shadow-sm flex justify-between pr-10 pl-10 pt-4 pb-4">
     <a href="{% url 'home' %}">
       <div class="flex items-center gap-4">
-        <img
-          src="{% static 'images/brand/logo-hotel.png' %}"
-          alt="Logo"
-          class="w-[70px] h-[auto]"
-        />
-
-        <h1 class="font-extralight text-xl">Hotel Trânsilvania</h1>
+        <img src="{% static 'images/brand/logo-b.png' %}" alt="Logo" class="w-[100px] h-[auto]" />
+        <h1>WATSONX Experience</h1>
       </div>
     </a>
 
-    <ul class="flex items-center gap-2">
-      {% if user.is_authenticated %}
-      <li>
-        <a
-          href="{% url 'minhas_reservas' %}"
-          class="font-extralight hover:underline font-bold mr-2gg"
-          >Minhas Reservas</a
-        >
-        <a href="{% url 'logout' %}" class="rounded-3xl btn btn-outline"
-          >Sair</a
-        >
-      </li>
-      {% else %}
-      <li>
-        <a
-          href="{% url 'cadastro' %}"
-          class="font-extralight hover:underline font-bold"
-          >Registrar-se</a
-        >
-      </li>
-      <li>
-        <a href="{% url 'login' %}" class="rounded-3xl btn btn-outline"
-          >Entrar</a
-        >
-      </li>
-      {% endif %}
-    </ul>
+
   </nav>
 </header>

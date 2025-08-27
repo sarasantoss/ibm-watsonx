@@ -1,0 +1,20 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+    content: ["./src/**/*.{js,ts,jsx,tsx,html}"],
+    theme: {
+        extend: {
+            fontFamily: {
+                sans: [
+                    "IBM Plex Sans",
+                    "system-ui",
+                    "-apple-system",
+                    "BlinkMacSystemFont",
+                    ".SFNSText-Regular",
+                    "sans-serif",
+                ],
+                inherit: "inherit",
+            },
+        },
+    },
+    plugins: [],
+}

@@ -1,22 +1,48 @@
-{% extends 'base.html' %} {% load static %} {% block content %}
-<header class="relative">
-  <img
-    src="{% static 'images/home/banner.jpg' %}"
-    alt="Banner top Hotel Transilvania"
-    class="w-full"
-  />
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
 
-  <button
-    style="background-color: var(--color-background)"
-    class="absolute text-white px-10 py-5 rounded-full left-1/2 bottom-8 cursor-pointer -translate-x-1/2 opacity-80 hover:opacity-100 transition-opacity duration-300"
-  >
-    Faça agora sua reserva!
-  </button>
+<header class="relative flex flex-col items-center p-8 gap-8 " style="background-color: #f4f4f4">
+
+  <!-- Bloco de texto em duas colunas -->
+
+  <div class="relative flex flex-col items-left p-8 gap-8">
+    <h1 class="text-4xl bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent ">
+      Conheça o WatsonX
+    </h1>
+  </div>
+  <div class="grid gap-6 max-w-5xl text-justify">
+    <p>O IBM watsonx é um <b>conjunto de soluções de IA generativa</b> que
+      acelera o impacto da IA generativa nos
+      fluxos de trabalho essenciais das empresas, com o objetivo de aumentar a produtividade</p>
+  </div>
+
+
+  <div class="grid grid-cols-2 gap-6 max-w-5xl text-justify">
+
+    <p>
+      Nossa Solução permite escolher entre modelos de base (foundation models) open source, trazer seus próprios modelos
+      ou usar os já existentes, com suporte para execução em qualquer nuvem
+    </p>
+    <p>
+      Oferece criação de IA responsável, utilizando dados corporativos confiáveis, com processos governados, tecnologia
+      aberta e transparente, e controles de governança e segurança para facilitar o cumprimento de normas e regulamentos
+    </p>
+  </div>
+
+
+  <!-- Vídeo -->
+  <video class="rounded-xl shadow-lg mt-6" width="1000" height="500" controls playsinline>
+    <source src="{% static 'images/videoplayback.mp4' %}" type="video/mp4" />
+    Seu navegador não suporta vídeo.
+  </video>
+
+  <div class="grid gap-6 max-w-5xl text-center text-blue-500 text-3xl">
+    <p>Há mais de 70 anos liderando a evolução da Inteligência Artificial, a IBM entrega soluções sólidas e seguras para
+      impulsionar resultados reais. Descubra como o WatsonX pode transformar o seu negócio hoje mesmo!</p>
+  </div>
+
+  <img src="{% static 'images/brand/watsonx-timeline-build.gif' %}" alt="Gif animado" class="mx-auto max-w-5xl " />
 </header>
-<section>{% include 'components/home/hotel-details.html' %}</section>
-<section>{% include 'components/home/highlights-services.html' %}</section>
-<section>{% include 'components/home/accomodations.html' %}</section>
-<section>{% include 'components/home/about-us.html' %}</section>
-<section>{% include 'components/home/location.html' %}</section>
-<section>{% include 'components/home/contact.html' %}</section>
+
 {% endblock %}
